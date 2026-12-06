@@ -479,6 +479,9 @@ Virtual try-on for rings, bracelets, necklaces, and earrings with on-model outpu
 **[HuHu AI](https://huhu.ai/virtual-jewelry-try-on/)**
 Jewelry try-on overlaying accessories onto model photos for on-model product imagery.
 
+**[Ateliq](https://ateliq.co/virtual-try-on/)**
+Virtual try-on for jewellery and clothes, in store on a counter or mirror screen and on a brand's website, with a live demo store.
+
 ---
 
 ### Managed Services and Agencies
